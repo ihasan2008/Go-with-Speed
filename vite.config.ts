@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project-site path: https://ihasan2008.github.io/Go-with-Speed/
+    base: '/Go-with-Speed/',
     plugins: [
       react(),
       tailwindcss(),
