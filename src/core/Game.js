@@ -455,9 +455,7 @@ export class Game {
     this.headlightsOn = initialClock.isNight;
     this.lastAutoNight = initialClock.isNight;
 
-    if (!this.renderer.isSoftwareGl) {
-      this.renderer.instance.compile(this.gameScene.scene, this.gameCamera.camera);
-    }
+    // Let Three.js compile materials progressively during the first rendered frames.
 
     this.loop = new GameLoop({
       onFixedUpdate: (dt) => this.fixedUpdate(dt),
