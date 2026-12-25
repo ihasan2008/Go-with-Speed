@@ -67,14 +67,14 @@ export class EnvironmentBuilder {
     trunkGeo.translate(0, 1.7, 0);
     const trunkMat = new THREE.MeshStandardMaterial({ color: 0x5c4033, roughness: 0.92 });
     const trunks = new THREE.InstancedMesh(trunkGeo, trunkMat, count);
-    trunks.castShadow = true;
+    trunks.castShadow = false;
 
     const crownGeo = new THREE.DodecahedronGeometry(2.3, 1);
     crownGeo.translate(0, 4.9, 0);
     const crownMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.84 });
     this.treeCrownMat = crownMat;
     const crowns = new THREE.InstancedMesh(crownGeo, crownMat, count);
-    crowns.castShadow = true;
+    crowns.castShadow = false;
 
     const dummy = new THREE.Object3D();
     const color = new THREE.Color();
