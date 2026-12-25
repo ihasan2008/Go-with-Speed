@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>GO WITH SPEED — 3D Open World Car Racing</title>
+    <meta name="description" content="Drive, race, drift, and explore a modern open-world 3D city. Offline single-player racing game powered by Three.js and Rapier physics." />
+    <meta property="og:title" content="GO WITH SPEED — 3D Open World Car Racing" />
+    <meta property="og:description" content="Drive • Race • Drift • Win. A 3D open-world car racing game for desktop and mobile." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="GWS" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="stylesheet" href="/styles/menu.css" />
+    <link rel="stylesheet" href="/styles/hud.css" />
+    <link rel="stylesheet" href="/styles/mobile.css" />
+  </head>
+  <body>
+    <div id="game-root">
+      <div id="canvas-container" aria-label="GO WITH SPEED 3D game viewport"></div>
+      <div id="speed-lines" aria-hidden="true"></div>
+      <div id="impact-flash" aria-hidden="true"></div>
+      <div id="ui-layer"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
