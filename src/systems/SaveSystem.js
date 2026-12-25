@@ -39,7 +39,7 @@ export function createDefaultSave() {
       totalCollisions: 0,
     },
     settings: {
-      quality: 'high',
+      quality: 'medium',
       sfxVolume: 0.75,
       musicVolume: 0.35,
       cameraSensitivity: 1.0,
